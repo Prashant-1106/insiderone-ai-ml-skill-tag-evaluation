@@ -25,7 +25,7 @@ totals = Counter()
 for r in read("job-descriptions-tagged.csv"):
     d = r["description"]
     m = re.search(
-        r"(?:We need someone who knows |You must be comfortable with |Required: |You will use )(.+?)(?: every day)?\\. ",
+        r"(?:We need someone who knows |You must be comfortable with |Required: |You will use )(.+?)(?: every day)?\. ",
         d
     )
     if not m:
