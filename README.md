@@ -29,7 +29,7 @@ Run `python evaluation.py` using Python 3. It regenerates `skill_evaluation.csv`
 ## Files
 - `skill_evaluation.csv`: row-by-row labels for all 50 jobs
 - `evaluation.py`: reproducible evaluation code
-- `report.pdf`: one-page write-up
+- `report.md`: written audit report
 - `job-descriptions-tagged.csv`: original input
 - `skill-list.csv`: original approved vocabulary
 
